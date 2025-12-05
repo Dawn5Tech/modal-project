@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 40px;
+    text-align: center;
+  }
+  
+  button {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 16px;
+  }
+  
+  #open-modal {
+    background-color: #007bff;
+    color: #fff;
+  }
+  
+  dialog {
+    padding: 20px 30px;
+    border: none;
+    border-radius: 10px;
+    animation: fadeIn 0.3s ease;
+  }
+  
+  /* Dim the background */
+  dialog::backdrop {
+    background: rgba(0,0,0,0.5);
+  }
+  
+  /* CTA button */
+  .cta {
+    background-color: #28a745;
+    color: #fff;
+    margin-right: 10px;
+  }
+  
+  .close {
+    background-color: #dc3545;
+    color: #fff;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+  }
